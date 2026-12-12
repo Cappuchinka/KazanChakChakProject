@@ -1,0 +1,23 @@
+.toolbar {
+    align-items: center;
+    height: 80px;
+    width: min(1344px, calc(100% - 48px));
+    margin-inline: auto;
+    border-bottom: 1px solid color-mix(in srgb, gray 20%, transparent);
+    gap: 28px;
+}
+
+/*
+.activeBtn {
+    color: var(--brand-color-text);
+}
+
+.navBtn {
+    cursor: pointer;
+    color: var(--brand-presets-grey-7);
+    transition: color 0.2s;
+    &:hover {
+        color: var(--brand-color-text);
+    }
+}
+*/

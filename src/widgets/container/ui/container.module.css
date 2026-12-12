@@ -1,0 +1,5 @@
+.pageContainer {
+    width: min(1344px, calc(100% - 48px));
+    margin-inline: auto;
+    margin-block: 24px;
+}

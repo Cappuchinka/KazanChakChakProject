@@ -1,0 +1,1 @@
+export { ProductCartSchema, type ProductCart } from './model';
